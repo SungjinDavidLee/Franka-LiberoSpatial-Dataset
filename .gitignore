@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.safetensors
+*.npz
+*.png
+*.mp4
+outputs/
+checkpoints/
+episodes*/
+groot_rollouts/
+.venv/
+wandb/
+
+# 문서용 샘플 이미지는 포함
+!docs/samples/*.png
